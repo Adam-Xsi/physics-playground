@@ -1,0 +1,4 @@
+# Pinned to the versions used to generate the figures and run the tests.
+numpy==2.6.0
+matplotlib==3.11.2
+pytest==9.2.0
