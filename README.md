@@ -80,6 +80,8 @@ All numbers in this README are written by `make_figures.py` to [figures/results.
 
 ## Quickstart
 
+The pinned dependencies in `requirements.txt` need Python 3.12 or newer.
+
 ```bash
 git clone https://github.com/Adam-Xsi/physics-playground.git
 cd physics-playground
